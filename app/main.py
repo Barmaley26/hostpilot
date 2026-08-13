@@ -130,7 +130,7 @@ font-weight:600;cursor:pointer}button:disabled{background:#9ca3af}
     <textarea id="inq" placeholder="Paste a guest email or message — any language…"></textarea>
     <button id="go" onclick="send()">Let HostPilot handle it</button>
     <div class="demo">Try: <a onclick="fill(1)">Christmas family booking</a> ·
-    <a onclick="fill(2)">dates unavailable</a> · <a onclick="fill(3)">Russian inquiry</a></div>
+    <a onclick="fill(2)">dates unavailable</a> · <a onclick="fill(3)">Spanish inquiry</a> · <a onclick="fill(4)">Chinese inquiry</a></div>
   </div>
   <div id="feed" style="margin-top:16px"></div>
 </section>
@@ -142,7 +142,8 @@ font-weight:600;cursor:pointer}button:disabled{background:#9ca3af}
 const D=[null,
 "Hi! We are a family of 6. We'd love to stay from December 20 to December 28 this year. Is the villa free for Christmas? If yes please book it. Sarah Mitchell, sarah.m@example.com",
 "Hello, do you have availability December 22 to 27? We are 4 people. John, john@example.com",
-"Здравствуйте! Хотим снять виллу на Новый год, с 29 декабря по 5 января, нас четверо. Если свободно — бронируйте. Дмитрий, dmitry@example.com"];
+"¡Hola! Nos gustaría alquilar la villa para Año Nuevo, del 29 de diciembre al 5 de enero, somos cuatro. Si está disponible, resérvenla por favor. Diego, diego@example.com",
+"你好！我们想在圣诞节前租别墅，12月15日到19日，两位客人。如果有空请帮我们预订。谢谢！李伟, liwei@example.com"];
 function fill(i){document.getElementById('inq').value=D[i]}
 async function refresh(){
   const r=await fetch('/api/state');const s=await r.json();
